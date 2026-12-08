@@ -11,7 +11,7 @@ I'm a Brazilian software developer with a degree in **Information Systems**, cur
 
 I build digital products at the intersection of software engineering, artificial intelligence and design, combining technical knowledge with product thinking and attention to detail.
 
-My interests extend beyond writing code — from software architecture and database design to user experience, automation and the development of intelligent systems.
+My interests extend beyond writing code, from software architecture and database design to user experience, automation and the development of intelligent systems.
 
 ---
 
