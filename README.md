@@ -1,64 +1,108 @@
-### 👨‍💻 About Me
 
-🎓 Graduated in **Information Systems**
+# Lucas Seabra.
 
-💻 Passionate about **Software Development, Data Analytics and Artificial Intelligence**.
+**Software Developer · Product Builder · AI Enthusiast**
 
-🚀 Building projects with **TypeScript, React, Next.js, Python and PostgreSQL**.
+---
 
-📚 Always learning, exploring new technologies and turning ideas into real-world solutions.
+## 01 / About me
 
-🌎 Based in Brazil | Advanced English | Basic French
+I'm a Brazilian software developer with a degree in **Information Systems**, currently pursuing a postgraduate specialization in **Artificial Intelligence Applied to Business Strategy and Innovation**.
 
-<h2 align="left">Techs</h2>
+I build digital products at the intersection of software engineering, artificial intelligence and design, combining technical knowledge with product thinking and attention to detail.
 
-###
+My interests extend beyond writing code — from software architecture and database design to user experience, automation and the development of intelligent systems.
 
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=js" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=ts" height="40" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=react" height="40" alt="react logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=cs" height="40" alt="csharp logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=dotnet" height="40" alt="dot-net logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=mysql" height="40" alt="mysql logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=prisma" height="40" alt="prisma logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=html" height="40" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=tailwind" height="40" alt="tailwindcss logo"  />
-</div>
+---
 
-###
+## 02 / Selected projects
 
-<h2 align="left">Stats</h2>
+### Ponto & Planta
 
-###
+A management platform designed for architecture offices, bringing projects, clients, tasks, documents and finances into a unified workspace.
+
+<img src="https://skillicons.dev/icons?i=ts,react,nestjs,postgres,supabase,threejs" height="32" alt="Ponto & Planta technologies" />
+
+### DentalHub
+
+A comprehensive healthcare management platform focused on clinical operations, patient management, scheduling and financial workflows.
+
+<img src="https://skillicons.dev/icons?i=ts,react,nodejs,prisma,postgres" height="32" alt="DentalHub technologies" />
+
+### Guardiões do Folclore
+
+An educational 2D game exploring Brazilian folklore through interactive storytelling, developed as my undergraduate final project.
+
+`Game Development` `GDevelop` `2D Design` `Education`
+
+---
+
+## 03 / Technical toolbox
+
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=ts,js,py,cs" alt="Languages" />
+
+**Frontend**
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,vite,html,css,tailwind,threejs" alt="Frontend" />
+
+**Backend & Databases**
+
+<img src="https://skillicons.dev/icons?i=nodejs,nestjs,dotnet,prisma,postgres,mysql,supabase" alt="Backend and databases" />
+
+**Infrastructure & Tools**
+
+<img src="https://skillicons.dev/icons?i=linux,bash,git,github,docker,vercel,postman" alt="Infrastructure and tools" />
+
+**Artificial Intelligence**
+
+AI Agents · LLM Integration · Automation · Prompt Engineering
+
+---
+
+## 04 / Beyond the code
+
+```text
+❯ fastfetch
+
+             .',;::::;,'.                lucas@fedora
+         .';:cccccccccccc:;,.            ──────────────────────────
+      .;cccccccccccccccccccccc;.         OS       Fedora Linux
+    .:cccccccccccccccccccccccccc:.       Location Brazil
+  .;ccccccccccccc;.:dddl:.;ccccccc;.     Degree   Information Systems
+ .:ccccccccccccc;OWMKOOXMWd;ccccccc:.    Studies  Applied AI
+.:ccccccccccccc;KMMc;cc;xMMc:ccccccc:.   Focus    Software Engineering
+,cccccccccccccc;MMM.;cc;;WW::cccccccc,   Hobbies  Books, Music, Tennis
+:cccccccccccccc;MMM.;cccccccccccccccc:   
+:ccccccc;oxOOOo;MMM000k.;cccccccccccc:   Languages
+cccccc:0MMKxdd:;MMMkddc.;cccccccccccc;   ├─ Portuguese   Native
+ccccc:XM0';cccc;MMM.;cccccccccccccccc'   ├─ English      Advanced
+ccccc;MMo;ccccc;MMW.;ccccccccccccccc;    └─ French       Intermediate
+ccccc;0MNc.ccc.xMMd:ccccccccccccccc;
+cccccc;dNMWXXXWM0::cccccccccccccc:,      Status   Building something.
+cccccccc;.:odl:.;cccccccccccccc:,.
+ccccccccccccccccccccccccccccc:'.
+:ccccccccccccccccccccccc:;,..
+ ':cccccccccccccccc::;,.
+
+❯ █
+```
+
+---
+
+## 05 / Let's connect
+
+<a href="https://www.linkedin.com/in/lucas-seabra-040248227/">
+  <img src="https://skillicons.dev/icons?i=linkedin" height="42" alt="LinkedIn" />
+</a>
+&nbsp;
+<a href="mailto:seabraa.lucas@gmail.com">
+  <img src="https://skillicons.dev/icons?i=gmail" height="42" alt="Email" />
+</a>
+
+---
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=LucasSeabraa&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=gruvbox_light&locale=en&hide_border=false&order=1" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=LucasSeabraa&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=gruvbox_light&hide_border=false&order=2" height="150" alt="languages graph"  />
-</div>
-
-###
-
-<h2 align="left">Social Medias</h2>
-
-###
-
-<div align="left">
-  <a href="https://www.linkedin.com/in/lucas-seabra-040248227/" target="blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin logo"  />
-  </a>
-  <a href="https://www.instagram.com/seabra.lucass/" target="blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/instagram/default.svg" width="52" height="40" alt="instagram logo"  />
-  </a>
-  <a href="mailto:seabraa.lucas@gmail.com" target="blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="52" height="40" alt="gmail logo"  />
-  </a>
+  <sub>Engineer. Build. Refine. Repeat.</sub>
 </div>
